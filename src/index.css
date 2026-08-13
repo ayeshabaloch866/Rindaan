@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-bg-dark: #3b2414;
+    --color-card-dark: #4a301c;
+    --color-card-hover: #5c3d24;
+    --color-amber-gold: #ffc95c;
+    --color-amber-bright: #ffb347;
+    --color-wood-tan: #c8965a;
+    --color-wood-dark: #8a5a35;
+    --color-text-light: #f8f5ef;
+    --color-text-muted: #bdae9e;
+  }
+
+  body {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+.font-script {
+  font-family: 'Caveat', cursive;
+}
+
+.font-serif-header {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-outfit {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Text Shadow Glows */
+.text-amber-glow {
+  text-shadow: 0 0 12px rgba(255, 201, 92, 0.4), 0 0 24px rgba(255, 179, 71, 0.2);
+}
+
+.text-gold-glow-strong {
+  text-shadow: 0 0 16px rgba(255, 201, 92, 0.7), 0 0 35px rgba(255, 179, 71, 0.4), 0 0 50px rgba(200, 150, 90, 0.2);
+}
+
+/* Custom Bamboo Lattice Pattern */
+.bg-bamboo-pattern {
+  background-color: #3b2414;
+  background-image: radial-gradient(#4a301c 1px, transparent 1px), radial-gradient(#4a301c 1px, #3b2414 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+/* Bamboo Slat Texture Effect */
+.bg-bamboo-slat {
+  background: linear-gradient(90deg, #4a301c 0%, #5c3d24 25%, #4a301c 50%, #5c3d24 75%, #4a301c 100%);
+  background-size: 30px 100%;
+}
+
+/* Glassmorphism Dark Card */
+.glass-panel {
+  background: rgba(28, 20, 13, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(200, 150, 90, 0.15);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(38, 28, 19, 0.9);
+  border-color: rgba(255, 201, 92, 0.4);
+  box-shadow: 0 10px 30px -10px rgba(255, 201, 92, 0.15);
+}
+
+/* Checkered Tile Motif Accent */
+.checkered-footer-stripe {
+  background-image: repeating-linear-gradient(45deg, #5c3d24 0, #5c3d24 10px, #3b2414 0, #3b2414 20px);
+}
+
+/* Bamboo Pole Vertical Texture — mimics real bamboo wall poles */
+.bg-bamboo-poles {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(200, 150, 90, 0.10) 0px,
+      rgba(200, 150, 90, 0.10) 4px,
+      transparent 4px,
+      transparent 26px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.15) 0px,
+      rgba(0, 0, 0, 0.15) 1px,
+      transparent 1px,
+      transparent 26px
+    );
+}
+
+/* Checkered floor motif — subtle, for footer/section backgrounds */
+.bg-checkered-floor {
+  background-image: repeating-conic-gradient(rgba(200, 150, 90, 0.06) 0% 25%, transparent 0% 50%);
+  background-size: 36px 36px;
+}
+
+/* Smooth Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #3b2414;
+}
+::-webkit-scrollbar-thumb {
+  background: #6b4527;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffc95c;
+}
